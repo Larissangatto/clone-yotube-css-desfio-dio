@@ -3,6 +3,10 @@
 body{
     box-sizing: border-box;
 }
+main{
+    display: flex
+    ;
+}
 .top-bar{
     box-sizing: border-box;
     border: 2px solid black;
@@ -200,6 +204,66 @@ body{
     font-weight: 400;
     font-style: 'regular';
     font-size: 14px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #515151;
+}
+.side-bar{
+    margin: 28px ;
+    box-sizing: border-box;
+    border: 1px solid purple;
+    display: flex;
+    flex-direction: column;
+    width: 372px;
+    height: 938px;
+}
+.videos{
+    box-sizing: border-box;
+    border: 1px solid rgb(0, 113, 128);
+    display: flex;
+    flex-direction: column;
+    width: 372px;
+    height: 90px;
+    gap:16px;
+}
+.video{
+    display: flex;
+    gap:16px;
+
+}
+.video img{
+    width: 160px;
+    height: 90px;
+}
+.infos-video{
+    display: flex;
+    flex-direction: column;
+    gap:5px;
+}
+.infos-video h3{
+    width: 196px;
+    font-family: Roboto;
+    font-weight: 600;
+    font-style: 'semi-bold';
+    font-size: 14px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #000;
+}
+.p-channel{
+    font-family: Roboto;
+    font-weight: 400;
+    font-style: 'regular';
+    font-size: 14px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #515151;
+}
+.p-views{
+    font-family: Roboto;
+    font-weight: 400;
+    font-style: 'regular';
+    font-size: 12px;
     line-height: 100%;
     letter-spacing: 0%;
     color: #515151;
