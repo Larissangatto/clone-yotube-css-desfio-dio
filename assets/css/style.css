@@ -1,85 +1,64 @@
 @import url('reset.css');
 @import url('fonts.css');
-
-.hamburger img,
-.search-button img,
-.micro img,
-.criar img,
-.notify img, 
-.user img{
-    width: 24px;
-    height: 24px;
+body{
+    box-sizing: border-box;
 }
-.logo-youtube{
-    width: 90px;
-    height: 20px;
-}
-
-.topbar{
-    background-color: #FFF;
-    width: 100%;
-    height: 56px;
-    position: fixed;
-    top:0;
-}
-.menu{
+.top-bar{
+    box-sizing: border-box;
+    border: 2px solid black;
     display: flex;
-    flex-direction: row;
-    justify-content: space-between;
-    align-items: center; width: 100%;
+    width: 1440px;
     height: 56px;
-  
+    justify-content: space-between;
+    padding: 0 24px;
+    align-items: center;
 }
 .menu-left{
     display: flex;
-    justify-content: space-between;
     width: 146px;
-    margin: 0 20px;
-    flex-shrink: 0;
-
+    overflow: hidden;
+    align-items: center;
+    justify-content: space-between;
+}
+.icon-youtube{
+    width: 90px;
+    height: 20px;
+}
+.hamburguer{
+    width: 24px;
+    height: 24px;
 }
 .menu-center{
     display: flex;
-    flex: 1;
-    min-width: 0;
-    max-width: 450px;  
-    justify-content: center;
-    gap: 10px;
     align-items: center;
-
+    width: 404px;
+    height: 40px;
+    border: 1px solid #CCC;
 }
-.search-wrapper{ 
-    background-color: #f5f2f2;
+#site-search{
+    width: 348px;
+    height: 100%;
+}
+.menu-center button{
     display: flex;
-    flex: 1;
-    max-width: 100%;
-    justify-content: space-between;
-    align-items: center;   
-    border-radius: 20px; 
-    border: 1px solid;
-}
-.search-button,.search-bar, .micro{
-    padding: 8px;
-}
-.search-bar{
-    width: 100%;
-    box-sizing: border-box;
-    border-radius: 20px 0 0 20px;
-    overflow: hidden;
-    border: transparent;
-    border-right: 1px solid;
-}
-.micro{
-    border-radius: 50%;
-    background-color:#F5F2F2;
+    align-items: center;
+    justify-content: center;
+    width: 57px;
+    height: 40px;
 }
 .menu-right{
-  
     display: flex;
-    flex-direction: row;
-    gap: 24px;
-    width: fit-content;
-    height: fit-content;
-    margin: 0 20px;
+    justify-content: space-between;
+    align-items: center;
+    width: 130px;
+    height: 34px;
 }
-  
+.icon-camera,
+.icon-bell{
+    width: 24px;
+    height: 24px;
+}
+.icon-avatar{
+    width: 34px;
+    height: 34px;
+}
